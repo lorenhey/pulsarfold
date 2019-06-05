@@ -36,18 +36,18 @@ provenance:
     duration: 10.0
     period: 0.1
     snr: 3.0
-  timestamp: '2026-09-16T19:37:59.881427+00:00'
+  timestamp: '2023-09-16T19:37:59.881427+00:00'
 - action: apply_rfi_mask
   parameters:
     mask_shape: !!python/tuple
     - 10000
     - 64
-  timestamp: '2026-09-16T19:37:59.888310+00:00'
+  timestamp: '2023-09-16T19:37:59.888310+00:00'
 - action: dedisperse
   parameters:
     dm: 50.0
     ref_freq: null
-  timestamp: '2026-09-16T19:37:59.899107+00:00'
+  timestamp: '2023-09-16T19:37:59.899107+00:00'
 - action: fold
   parameters:
     n_bins: 128

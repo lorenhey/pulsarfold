@@ -4,18 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pulsarfold"
-version = "0.1.0"
-description = "A compact workbench for pulsar observation analysis"
+version = "0.9.1"
+description = "Banco compacto para análisis de observaciones de púlsares / A compact workbench for pulsar observation analysis"
 readme = "README.md"
 requires-python = ">=3.12"
-license = {text = "MIT"}
-authors = [
-  {name = "Loren", email = "lorenhey@example.com"},
-]
+license = {text = "CC0-1.0"}
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
+    "License :: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
     "Programming Language :: Python :: 3",
     "Topic :: Scientific/Engineering :: Astronomy",
 ]
